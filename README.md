@@ -4,6 +4,8 @@ Driving school price lists in Germany are hard to compare and the exam and offic
 
 **Use it online:** [hmsk.life/de/tools/fuehrerschein-kosten](https://hmsk.life/de/tools/fuehrerschein-kosten/) (runs in your browser, nothing is sent anywhere).
 
+[![Führerschein-Kosten-Rechner: screenshot](https://hmsk.life/assets/images/tools/fuehrerschein-kosten.png)](https://hmsk.life/tools/fuehrerschein-kosten/)
+
 ## What it does
 
 - Classes B, B197, BE, A1, A2, A, AM and Mofa, each with what it requires (theory/practical test, special drives, eye test, first aid, licence office).
